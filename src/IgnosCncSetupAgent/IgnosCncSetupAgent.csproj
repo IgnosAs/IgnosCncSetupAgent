@@ -8,15 +8,15 @@
   </PropertyGroup>
 
   <ItemGroup>
-	<PackageReference Include="Azure.Messaging.ServiceBus" Version="7.20.2" />
+	<PackageReference Include="Azure.Messaging.ServiceBus" Version="7.21.0" />
 
     <PackageReference Include="Azure.ResourceManager.ServiceBus" Version="1.2.0" />
-    <PackageReference Include="Azure.Storage.Blobs" Version="12.29.2" />
+    <PackageReference Include="Azure.Storage.Blobs" Version="12.30.2" />
     <PackageReference Include="Ignos.Api.Client" Version="20260914.17.1" />
-    <PackageReference Include="Ignos.Common.Domain" Version="2026.9.14.17127" />
+    <PackageReference Include="Ignos.Common.Domain" Version="2026.12.21.18719-alpha" />
     <PackageReference Include="Microsoft.ApplicationInsights.WorkerService" Version="2.23.0" />
 
-    <PackageReference Include="Microsoft.Extensions.Hosting" Version="10.0.12" />
-    <PackageReference Include="Microsoft.Extensions.Hosting.WindowsServices" Version="10.0.12" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="10.0.16" />
+    <PackageReference Include="Microsoft.Extensions.Hosting.WindowsServices" Version="10.0.16" />
   </ItemGroup>
 </Project>
