@@ -13,7 +13,7 @@
     <PackageReference Include="Azure.ResourceManager.ServiceBus" Version="1.2.0" />
     <PackageReference Include="Azure.Storage.Blobs" Version="12.30.2" />
     <PackageReference Include="Ignos.Api.Client" Version="20260914.17.1" />
-    <PackageReference Include="Ignos.Common.Domain" Version="2026.12.21.18719-alpha" />
+    <PackageReference Include="Ignos.Common.Domain" Version="2026.12.22.18772" />
     <PackageReference Include="Microsoft.ApplicationInsights.WorkerService" Version="2.23.0" />
 
     <PackageReference Include="Microsoft.Extensions.Hosting" Version="10.0.16" />
